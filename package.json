@@ -9,5 +9,9 @@
     "license": "Apache-2.0",
     "dependencies": {
         "ro-crate-masp": "github:Language-Research-Technology/ro-crate-masp"
+    },
+    "devDependencies": {
+        "@crate-works/ro-crate-masp-tools": "^0.1.0",
+        "@crate-works/ro-crate-masp-validator": "^0.1.0"
     }
 }
