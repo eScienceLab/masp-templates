@@ -1,0 +1,135 @@
+{
+    "@context": [
+        "https://w3id.org/ro/crate/1.3/context"
+    ],
+    "@graph": [
+        {
+            "@type": "CreativeWork",
+            "@id": "ro-crate-metadata.json",
+            "about": {
+                "@id": "https://tre72.org/activities/A123/6"
+            },
+            "conformsTo": {
+                "@id": "https://w3id.org/ro/crate/1.3"
+            }
+        },
+        {
+            "@id": "https://tre72.org/activities/A123/6",
+            "@type": "Dataset",
+            "conformsTo": [
+                {
+                    "@id": "https://w3id.org/5s-crate/1.0-DRAFT"
+                }
+            ],
+            "identifier": {
+                "@id": "https://tre72.org/activities/A123/6"
+            },
+            "version": 6,
+            "pav:previousVersion": {
+                "@id": "https://tre72.org/activities/A123/5"
+            },
+            "dct:isVersionOf": {
+                "@id": "https://tre72.org/activities/A123"
+            },
+            "name": "Output check (TRE72)",
+            "description": "Output check for regression of A123 enquiry in TRE72.",
+            "dateCreated": "2027-03-13T09:00:00Z",
+            "datePublished": "2027-03-13T09:01:00Z",
+            "license": {
+                "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+            },
+            "publisher": {
+                "@id": "https://ror.org/027m9bs27"
+            },
+            "hasPart": [
+                {
+                    "@id": "https://tre72.org/activities/A123/assets/study_dataset/v1"
+                },
+                {
+                    "@id": "https://tre72.org/activities/A123/assets/study_dataset/v1/sacro_analysis"
+                }
+            ],
+            "mentions": [
+                {
+                    "@id": "urn:uuid:6b1eaa63-25b0-4dd2-9c92-a35a3f5cd58a"
+                }
+            ]
+        },
+        {
+            "@id": "https://w3id.org/5s-crate/1.0-DRAFT",
+            "@type": [
+                "CreativeWork",
+                "Profile"
+            ],
+            "name": "Five Safes RO-Crate profile",
+            "version": "1.0-DRAFT"
+        },
+        {
+            "@id": "urn:uuid:6b1eaa63-25b0-4dd2-9c92-a35a3f5cd58a",
+            "@type": [
+                "AssessAction",
+                "prov:Activity"
+            ],
+            "additionalType": {
+                "@id": "https://w3id.org/dpv/risk#RiskAssessment"
+            },
+            "name": "SACRO disclosure assessment",
+            "agent": {
+                "@id": "https://orcid.org/0000-0002-1825-0097"
+            },
+            "provider": {
+                "@id": "https://ror.org/027m9bs27"
+            },
+            "instrument": {
+                "@id": "https://doi.org/10.5281/zenodo.18456450"
+            },
+            "object": {
+                "@id": "https://tre72.org/activities/A123/assets/study_dataset/v1"
+            },
+            "result": {
+                "@id": "https://tre72.org/activities/A123/assets/study_dataset/v1/sacro_analysis"
+            },
+            "startTime": "2027-03-13T09:00:00Z",
+            "endTime": "2027-03-13T09:00:30Z",
+            "actionStatus": {
+                "@id": "http://schema.org/CompletedActionStatus"
+            }
+        },
+        {
+            "@id": "https://doi.org/10.5281/zenodo.18456450",
+            "@type": "SoftwareApplication",
+            "name": "ACRO",
+            "url": "https://github.com/AI-SDC/acro",
+            "version": "0.4.12"
+        },
+        {
+            "@id": "https://ror.org/027m9bs27",
+            "@type": "Organization",
+            "name": "TRE72"
+        },
+        {
+            "@id": "https://orcid.org/0000-0002-1825-0097",
+            "@type": "Person",
+            "affiliation": {
+                "@id": "https://ror.org/05gq02987"
+            },
+            "name": "Josiah Stinkney Carberry"
+        },
+        {
+            "@id": "https://ror.org/05gq02987",
+            "@type": "Organization",
+            "name": "Brown University"
+        },
+        {
+            "@id": "https://tre72.org/activities/A123/assets/study_dataset/v1",
+            "@type": "Dataset",
+            "name": "Study Dataset for Exfiltration",
+            "version": "1"
+        },
+        {
+            "@id": "https://tre72.org/activities/A123/assets/study_dataset/v1/sacro_analysis",
+            "@type": "Dataset",
+            "name": "SACRO analysis of Study Dataset"
+        }
+    ]
+}
